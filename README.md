@@ -33,6 +33,16 @@ The full rules are in [`docs/rules_en.md`](docs/rules_en.md).
 
 The current formula turns out to be too generous: players crowd into widths 3–4 and hit almost every time. The full analysis is in [`reports/analysis_report_en.md`](reports/analysis_report_en.md).
 
+## Round two: skill levels, pilot games and inferential tests
+
+Round two ([`round2/`](round2/)) adds a C engine with search-based (PIMC) bots at three skill levels, the first pilot games with human players, and a full set of inferential tests. Report: [`round2/REPORT.md`](round2/REPORT.md) · tests: [`round2/analysis/inferential_tests.ipynb`](round2/analysis/inferential_tests.ipynb).
+
+- **Pilot:** symmetric scoring encouraged wide "insurance" bids and passing. The rules were changed to a fixed −50 for a missed bid, a width cap of g ≤ 6, and 0 / −50 for a pass.
+- **Skill:** skill level separates the bot groups in every test (A < M < experts ≤ range-bid expert; ANOVA F = 477, p < .001, η² = .010). Which game a bot learned from (Batak, Oh Hell or both) matters far less.
+- **Luck vs. estimation:** hand strength barely predicts score (ANCOVA: error variance −1.4 %). The score depends on how accurately a hand is estimated, not on how strong it is.
+
+![Round two group means](round2/out/figures/study_a_group_means.png)
+
 ## Method
 
 - **Bots:** each player knows its own hand, deals the unseen cards at random 40 times to estimate its trick distribution, and bids the range with the highest expected score. During play it tries to win or lose tricks according to its target.

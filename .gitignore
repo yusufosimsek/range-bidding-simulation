@@ -4,3 +4,8 @@ __pycache__/
 .venv/
 .DS_Store
 .ipynb_checkpoints/
+# round 2: binaries and large raw simulation outputs (regenerate with the scripts)
+round2/bin/
+round2/out/runs/
+round2/out/study_a/
+round2/out/study_b/

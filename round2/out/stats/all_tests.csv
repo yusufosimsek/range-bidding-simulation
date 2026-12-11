@@ -1,0 +1,134 @@
+study,players,test,effect,statistic,df,p,significant,effect_size_name,effect_size,note
+A,4,Levene,variance(score) by group,320.37966592909703,5,0.0,True,,,
+A,3,Levene,variance(score) by group,925.7166211068188,5,0.0,True,,,
+A,4,One-way ANOVA,score ~ group,477.41207595007774,"5, 239994",0.0,True,eta²,0.00984837831805201,omega²=0.0098
+A,4,Welch ANOVA,score ~ group,407.8129238216595,"5, 111678",0.0,True,eta²,0.00984837831804977,
+A,4,Kruskal–Wallis,score ~ group,12406.168424001302,5,0.0,True,epsilon²,0.05167282692067844,
+A,3,One-way ANOVA,score ~ group,474.47023249907943,"5, 239994",0.0,True,eta²,0.00978828600222993,omega²=0.0098
+A,3,Welch ANOVA,score ~ group,408.62391945020215,"5, 111585",0.0,True,eta²,0.009788286002227035,
+A,3,Kruskal–Wallis,score ~ group,23978.547934496666,5,0.0,True,epsilon²,0.09989228036741196,
+A,4,Welch t-test,score E vs Eh,-5.794969503361804,75984,6.860251198241114e-09,True,Cohen d,-0.040976622325963705,Bonferroni α=0.0083; sig=True
+A,4,z-test (2 proportions),success E vs Eh,20.088444711150956,,9.313397297527731e-90,True,diff,0.041000000000000036,sig_bonf=True
+A,4,z-test (2 proportions),hand win E vs Eh,-61.658233563896694,,0.0,True,diff,-0.21104999999999996,sig_bonf=True
+A,4,Welch t-test,score EB vs EO,3.8094707062663224,73010,0.00013937860292834978,True,Cohen d,0.026937025691324227,Bonferroni α=0.0083; sig=True
+A,4,z-test (2 proportions),success EB vs EO,28.717984930870713,,2.2751563611391944e-181,True,diff,0.06007499999999999,sig_bonf=True
+A,4,z-test (2 proportions),hand win EB vs EO,-48.44816095622192,,0.0,True,diff,-0.16632500000000006,sig_bonf=True
+A,4,Welch t-test,score E vs EB,-3.8470230178278877,79948,0.00011965448101644395,True,Cohen d,-0.027202560632868356,Bonferroni α=0.0083; sig=True
+A,4,z-test (2 proportions),success E vs EB,-2.426382333391888,,0.015250194723101209,True,diff,-0.004349999999999965,sig_bonf=False
+A,4,z-test (2 proportions),hand win E vs EB,-4.72382162422263,,2.3145344683253637e-06,True,diff,-0.016674999999999995,sig_bonf=True
+A,4,Welch t-test,score E vs EO,0.5667752708894191,73925,0.5708685945014625,False,Cohen d,0.004007706374547507,Bonferroni α=0.0083; sig=False
+A,4,z-test (2 proportions),success E vs EO,26.376327892682035,,2.561241589712402e-153,True,diff,0.055725000000000025,sig_bonf=True
+A,4,z-test (2 proportions),hand win E vs EO,-53.08920313099452,,0.0,True,diff,-0.18300000000000005,sig_bonf=True
+A,4,Welch t-test,score M vs E,-12.488239415431257,78884,9.356542022194252e-36,True,Cohen d,-0.08830518775732568,Bonferroni α=0.0083; sig=True
+A,4,z-test (2 proportions),success M vs E,-12.729110661986628,,4.074537227655848e-37,True,diff,-0.024924999999999975,sig_bonf=True
+A,4,z-test (2 proportions),hand win M vs E,-6.216407014958775,,5.086675803116033e-10,True,diff,-0.021975000000000022,sig_bonf=True
+A,4,Welch t-test,score A vs M,-23.382687754386186,77510,1.6799125021633968e-120,True,Cohen d,-0.16534057073494116,Bonferroni α=0.0083; sig=True
+A,4,z-test (2 proportions),success A vs M,-23.531625253194306,,1.9362504859239007e-122,True,diff,-0.054750000000000076,sig_bonf=True
+A,4,z-test (2 proportions),hand win A vs M,-9.878920466671588,,5.1383459460451024e-23,True,diff,-0.03489999999999999,sig_bonf=True
+A,3,Welch t-test,score E vs Eh,-10.335805106720246,74925,5.04496034873384e-25,True,Cohen d,-0.07308517879984432,Bonferroni α=0.0083; sig=True
+A,3,z-test (2 proportions),success E vs Eh,22.32973360403419,,1.9005679022638116e-110,True,diff,0.05020000000000002,sig_bonf=True
+A,3,z-test (2 proportions),hand win E vs Eh,-26.927129143248184,,1.0571617628082567e-159,True,diff,-0.08135000000000003,sig_bonf=True
+A,3,Welch t-test,score EB vs EO,-2.0958023729862982,71039,0.03610325536161553,True,Cohen d,-0.014819560699654694,Bonferroni α=0.0083; sig=False
+A,3,z-test (2 proportions),success EB vs EO,30.6959019692613,,6.455525193545408e-207,True,diff,0.06664999999999999,sig_bonf=True
+A,3,z-test (2 proportions),hand win EB vs EO,-14.769484009058285,,2.3047062383435085e-49,True,diff,-0.04722500000000007,sig_bonf=True
+A,3,Welch t-test,score E vs EB,-2.283012609571956,79111,0.02243226556636505,True,Cohen d,-0.016143336977627255,Bonferroni α=0.0083; sig=False
+A,3,z-test (2 proportions),success E vs EB,-8.795845500076677,,1.4197482932882795e-18,True,diff,-0.016924999999999968,sig_bonf=True
+A,3,z-test (2 proportions),hand win E vs EB,9.080729306102283,,1.0784974124764419e-19,True,diff,0.029299999999999993,sig_bonf=True
+A,3,Welch t-test,score E vs EO,-3.8889155900737324,74970,0.00010077989566744048,True,Cohen d,-0.0274987858520322,Bonferroni α=0.0083; sig=True
+A,3,z-test (2 proportions),success E vs EO,22.138534789484705,,1.345394929610897e-108,True,diff,0.04972500000000002,sig_bonf=True
+A,3,z-test (2 proportions),hand win E vs EO,-5.696790800812967,,1.2208357516746257e-08,True,diff,-0.01792500000000008,sig_bonf=True
+A,3,Welch t-test,score M vs E,-15.494369380912788,79620,4.5429451485877583e-54,True,Cohen d,-0.10956173659452641,Bonferroni α=0.0083; sig=True
+A,3,z-test (2 proportions),success M vs E,-9.56073424685687,,1.1692419216773244e-21,True,diff,-0.020199999999999996,sig_bonf=True
+A,3,z-test (2 proportions),hand win M vs E,-16.04146857735943,,6.558492639124054e-58,True,diff,-0.052324999999999955,sig_bonf=True
+A,3,Welch t-test,score A vs M,-17.471549406648194,77269,3.194113781109308e-68,True,Cohen d,-0.12354251063276739,Bonferroni α=0.0083; sig=True
+A,3,z-test (2 proportions),success A vs M,-23.692863731233885,,4.271294066649467e-124,True,diff,-0.057800000000000074,sig_bonf=True
+A,3,z-test (2 proportions),hand win A vs M,-5.557574648516821,,2.7354900650125273e-08,True,diff,-0.018650000000000055,sig_bonf=True
+A,4,z-test (1 proportion),hand win A vs 1/n,85.35656749055644,,0.0,True,rate,0.4628,
+A,4,z-test (1 proportion),hand win M vs 1/n,99.08104828303627,,0.0,True,rate,0.4977,
+A,4,z-test (1 proportion),hand win EB vs 1/n,114.84389371508274,,0.0,True,rate,0.53635,
+A,4,z-test (1 proportion),hand win EO vs 1/n,198.07220713131053,,0.0,True,rate,0.702675,
+A,4,z-test (1 proportion),hand win E vs 1/n,107.95361127926597,,0.0,True,rate,0.519675,
+A,4,z-test (1 proportion),hand win Eh vs 1/n,216.746305487825,,0.0,True,rate,0.730725,
+A,3,z-test (1 proportion),hand win A vs 1/n,131.80944821861232,,0.0,True,rate,0.648075,
+A,3,z-test (1 proportion),hand win M vs 1/n,141.45229473096725,,0.0,True,rate,0.666725,
+A,3,z-test (1 proportion),hand win EB vs 1/n,154.09418500287694,,0.0,True,rate,0.68975,
+A,3,z-test (1 proportion),hand win EO vs 1/n,183.3585195937352,,0.0,True,rate,0.736975,
+A,3,z-test (1 proportion),hand win E vs 1/n,171.63440037701827,,0.0,True,rate,0.71905,
+A,3,z-test (1 proportion),hand win Eh vs 1/n,233.7087976536848,,0.0,True,rate,0.8004,
+A,4,Chi-square,made bid × group,2277.4690300277143,5,0.0,True,Cramér V,0.09741383008475821,
+A,4,Chi-square,won hand × group,10421.606132447581,5,0.0,True,Cramér V,0.20838272213693307,
+A,4,Chi-square,won 12-hand match × group,726.5566468447391,5,8.88676636580939e-155,True,Cramér V,0.19057955879000046,
+A,4,Chi-square,bid width class × group,19893.99601542134,10,0.0,True,Cramér V,0.2035824772226917,
+A,3,Chi-square,made bid × group,2399.767466580107,5,0.0,True,Cramér V,0.09999515543640325,
+A,3,Chi-square,won hand × group,2934.250984032177,5,0.0,True,Cramér V,0.11057145095729158,
+A,3,Chi-square,won 12-hand match × group,689.5080116525478,5,9.114936502191555e-147,True,Cramér V,0.18565696022840386,
+A,3,Chi-square,bid width class × group,63946.36306729803,10,0.0,True,Cramér V,0.3649953283585114,
+A,4,ANCOVA,score ~ group + hcp + maxlen,485.0568814385053,"5, 239992",0.0,True,partial eta²,0.010004585329479784,error variance reduced 1.4%
+A,4,ANCOVA covariate,hcp,1.1232190937416358,1,0.2892274208474474,False,,,
+A,4,ANCOVA covariate,maxlen,3478.641461967424,1,0.0,True,,,
+A,3,ANCOVA,score ~ group + hcp + maxlen,481.97964104565034,"5, 239992",0.0,True,partial eta²,0.009941746426374617,error variance reduced 1.8%
+A,3,ANCOVA covariate,hcp,1362.7925310912444,1,1.7621354847454817e-297,True,,,
+A,3,ANCOVA covariate,maxlen,3088.9146183973503,1,0.0,True,,,
+A,3+4,Two-way ANOVA,group,941.2556760309748,"5, 479988",0.0,True,partial eta²,0.009709787365106156,
+A,3+4,Two-way ANOVA,n,1.7588448752939015e-25,"1, 479988",0.9999999999996654,False,partial eta²,3.6643517656564366e-31,
+A,3+4,Two-way ANOVA,group:n,10.62654315019903,"5, 479988",3.1629461328073734e-10,True,partial eta²,0.00011068367298111697,
+A,4,MANOVA,"(score,width,tricks,miss) ~ group [Pillai's trace]",1361.4649716694812,"20, 959976",0.0,True,Pillai's trace,0.11032882197459025,
+A,4,MANOVA,"(score,width,tricks,miss) ~ group [Wilks' lambda]",1412.0509141222103,"20, 795961",0.0,True,Wilks' lambda,0.8907996811229799,
+A,4,MANCOVA,"(score,width,tricks,miss) ~ group [Pillai's trace]",1520.8993965035347,"20, 959968",0.0,True,Pillai's trace,0.12285306254643195,
+A,4,MANCOVA,"(score,width,tricks,miss) ~ group [Wilks' lambda]",1583.4370737623105,"20, 795954",0.0,True,Wilks' lambda,0.8786211609684049,
+A,4,MANCOVA covariate,hcp,34757.135374991965,,0.0,True,Pillai,0.36681294736322817,
+A,4,MANCOVA covariate,maxlen,7837.417191272749,,0.0,True,Pillai,0.11553704788104377,
+A,3,MANOVA,"(score,width,tricks,miss) ~ group [Pillai's trace]",2764.635458432455,"20, 959976",0.0,True,Pillai's trace,0.21784463036953214,
+A,3,MANOVA,"(score,width,tricks,miss) ~ group [Wilks' lambda]",3009.5625754815896,"20, 795961",0.0,True,Wilks' lambda,0.7852325099837933,
+A,3,MANCOVA,"(score,width,tricks,miss) ~ group [Pillai's trace]",3073.381874789668,"20, 959968",0.0,True,Pillai's trace,0.24071076136129627,
+A,3,MANCOVA,"(score,width,tricks,miss) ~ group [Wilks' lambda]",3373.242809113958,"20, 795954",0.0,True,Wilks' lambda,0.7635050254415794,
+A,3,MANCOVA covariate,hcp,41669.37223512687,,0.0,True,Pillai,0.4098628568455545,
+A,3,MANCOVA covariate,maxlen,9210.686303462666,,0.0,True,Pillai,0.1330871399354503,
+B,4,RM-ANOVA (GG),rel_score ~ group [batak],293.38769078262976,"5, 99995",1.550047865563976e-303,True,partial eta²,0.005700402853411027,eps_GG=0.970
+B,4,Friedman,rel_score ~ group [batak],1294.9698115990896,5,7.85402520610776e-278,True,Kendall W,0.012949698115990897,
+B,4,RM-ANOVA (GG),rel_score ~ group [ohell],254.09446250965414,"5, 99995",1.8191952258971605e-270,True,partial eta²,0.0098195534812143,eps_GG=0.999
+B,4,Friedman,rel_score ~ group [ohell],935.0262677964322,5,6.983496622545342e-200,True,Kendall W,0.009350262677964322,
+B,4,RM-ANOVA (GG),rel_score ~ group [hybrid],258.2216223345543,"5, 99995",1.0561120374119212e-260,True,partial eta²,0.007892162248106887,eps_GG=0.947
+B,4,Friedman,rel_score ~ group [hybrid],4063.0858150033346,5,0.0,True,Kendall W,0.040630858150033346,
+B,3,RM-ANOVA (GG),rel_score ~ group [batak],567.5393528833905,"5, 99995",0.0,True,partial eta²,0.01299331830078962,eps_GG=0.972
+B,3,Friedman,rel_score ~ group [batak],3254.7365430109376,5,0.0,True,Kendall W,0.03254736543010937,
+B,3,RM-ANOVA (GG),rel_score ~ group [ohell],483.1178417790851,"5, 99995",0.0,True,partial eta²,0.01856538053144555,eps_GG=0.999
+B,3,Friedman,rel_score ~ group [ohell],2033.976380833755,5,0.0,True,Kendall W,0.02033976380833755,
+B,3,RM-ANOVA (GG),rel_score ~ group [hybrid],204.26277698737908,"5, 99995",8.624722777103355e-207,True,partial eta²,0.005707042579783434,eps_GG=0.950
+B,3,Friedman,rel_score ~ group [hybrid],10105.584458195479,5,0.0,True,Kendall W,0.1010558445819548,
+B,4,Two-way RM-ANOVA,zrel ~ group,759.8561300819562,"5, 99995",0.0,True,partial eta²,0.007579801675511402,
+B,4,Two-way RM-ANOVA,zrel ~ game,21.66638377806815,"2, 39998",1.4365383279598489e-09,True,partial eta²,0.00027952609952622113,
+B,4,Two-way RM-ANOVA,zrel ~ group * game,11.54394510865921,"10, 199990",3.7437440019468634e-19,True,partial eta²,0.0002276758600707608,
+B,3,Two-way RM-ANOVA,zrel ~ group,1111.4356621940553,"5, 99995",0.0,True,partial eta²,0.011159951289466362,
+B,3,Two-way RM-ANOVA,zrel ~ game,22.0008856090761,"2, 39998",3.904905460239408e-10,True,partial eta²,0.0002693957141833737,
+B,3,Two-way RM-ANOVA,zrel ~ group * game,64.69716177358423,"10, 199990",2.4545788285476234e-127,True,partial eta²,0.001290589433186709,
+B,4,Paired t-test,rel_score E vs Eh [hybrid],-2.890759016198181,19999,0.0038472623832154526,True,Cohen dz,-0.02044075303129887,sig_bonf=True
+B,4,Paired t-test,rel_score EB vs EO [hybrid],1.4955655257632745,19999,0.13478269152701775,False,Cohen dz,0.010575245249760357,sig_bonf=False
+B,4,Paired t-test,rel_score E vs EB [hybrid],-2.2289574426078933,19999,0.025827802857457567,True,Cohen dz,-0.015761109226442662,sig_bonf=False
+B,4,Paired t-test,rel_score E vs EO [hybrid],-0.3234984468314955,19999,0.7463211661283103,False,Cohen dz,-0.0022874794545786627,sig_bonf=False
+B,4,Paired t-test,rel_score M vs E [hybrid],-9.177138842465798,19999,4.8463433647612565e-20,True,Cohen dz,-0.06489217107398029,sig_bonf=True
+B,4,Paired t-test,rel_score A vs M [hybrid],-17.99581714148467,19999,7.748477981351999e-72,True,Cohen dz,-0.12724964333736924,sig_bonf=True
+B,3,Paired t-test,rel_score E vs Eh [hybrid],-5.771736125769525,19999,7.96191330526439e-09,True,Cohen dz,-0.04081233753751004,sig_bonf=True
+B,3,Paired t-test,rel_score EB vs EO [hybrid],-3.3158117600286134,19999,0.0009153999763827769,True,Cohen dz,-0.02344632980654334,sig_bonf=True
+B,3,Paired t-test,rel_score E vs EB [hybrid],-2.9063572904221737,19999,0.003660648975174113,True,Cohen dz,-0.020551049486084792,sig_bonf=True
+B,3,Paired t-test,rel_score E vs EO [hybrid],-5.78118831602664,19999,7.527871969798691e-09,True,Cohen dz,-0.040879174615788744,sig_bonf=True
+B,3,Paired t-test,rel_score M vs E [hybrid],-10.085231094360799,19999,7.323186682177515e-24,True,Cohen dz,-0.07131335296655947,sig_bonf=True
+B,3,Paired t-test,rel_score A vs M [hybrid],-10.747126667453127,19999,7.239236599954084e-27,True,Cohen dz,-0.0759936614482689,sig_bonf=True
+B,4,Cochran's Q,success ~ group [batak],1383.429525948966,5,5.361560286340749e-297,True,,,"rates A=0.860, M=0.879, EB=0.889, EO=0.923, E=0.874, Eh=0.931"
+B,4,Cochran's Q,success ~ group [ohell],1292.1833968955375,5,3.153214333544899e-277,True,,,"rates A=0.435, M=0.488, EB=0.577, EO=0.552, E=0.548, Eh=0.569"
+B,4,Cochran's Q,success ~ group [hybrid],1430.868444363686,5,2.8183423280178137e-307,True,,,"rates A=0.847, M=0.904, EB=0.931, EO=0.875, E=0.929, Eh=0.886"
+B,4,McNemar,success E vs Eh [hybrid],271.71869123730727,1,4.789964655711926e-61,True,diff,0.04254999999999998,sig_bonf=True
+B,4,McNemar,success EB vs EO [hybrid],419.44671280276816,1,3.2201488995769163e-93,True,diff,0.05510000000000004,sig_bonf=True
+B,4,McNemar,success E vs EB [hybrid],0.7276810780460415,1,0.39363587555860735,False,diff,-0.0018500000000000183,sig_bonf=False
+B,4,McNemar,success E vs EO [hybrid],391.0521588946459,1,4.884518715228862e-87,True,diff,0.05325000000000002,sig_bonf=True
+B,4,McNemar,success M vs E [hybrid],108.0989061075661,1,2.5569460660233466e-25,True,diff,-0.024399999999999977,sig_bonf=True
+B,4,McNemar,success A vs M [hybrid],378.6900635470826,1,2.399696246462537e-84,True,diff,-0.05730000000000002,sig_bonf=True
+B,3,Cochran's Q,success ~ group [batak],2445.0685118276638,5,0.0,True,,,"rates A=0.871, M=0.914, EB=0.927, EO=0.905, E=0.924, Eh=0.977"
+B,3,Cochran's Q,success ~ group [ohell],2473.343999606601,5,0.0,True,,,"rates A=0.309, M=0.414, EB=0.498, EO=0.499, E=0.499, Eh=0.483"
+B,3,Cochran's Q,success ~ group [hybrid],1610.5851592047159,5,0.0,True,,,"rates A=0.831, M=0.886, EB=0.928, EO=0.860, E=0.909, Eh=0.861"
+B,3,McNemar,success E vs Eh [hybrid],313.00375939849624,1,4.8404521298607144e-70,True,diff,0.047900000000000054,sig_bonf=True
+B,3,McNemar,success EB vs EO [hybrid],638.0114903683677,1,9.045090764030338e-141,True,diff,0.06874999999999998,sig_bonf=True
+B,3,McNemar,success E vs EB [hybrid],75.1098294884654,1,4.452441230247573e-18,True,diff,-0.019399999999999973,sig_bonf=True
+B,3,McNemar,success E vs EO [hybrid],340.04756908009796,1,6.230327903460525e-76,True,diff,0.049350000000000005,sig_bonf=True
+B,3,McNemar,success M vs E [hybrid],85.12541118421052,1,2.8002852053940333e-20,True,diff,-0.022800000000000042,sig_bonf=True
+B,3,McNemar,success A vs M [hybrid],323.71085313174945,1,2.2522230661120964e-72,True,diff,-0.05479999999999996,sig_bonf=True

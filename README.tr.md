@@ -33,6 +33,16 @@ Kurallara göre oynayan botlarla 36.300 el (104.800 tahmin) simüle edilmiştir.
 
 Mevcut formülün fazla cömert olduğu, oyuncuların 3–4 genişliğe yığılıp neredeyse her elde tutturduğu gösterilmiştir. Ayrıntılı analiz [`reports/analysis_report_tr.md`](reports/analysis_report_tr.md) dosyasındadır.
 
+## İkinci tur: beceri düzeyleri, pilot oyunlar ve çıkarımsal testler
+
+İkinci tur ([`round2/`](round2/)), üç beceri düzeyinde arama temelli (PIMC) botlar içeren bir C motorunu, insan oyuncularla oynanan ilk pilot oyunları ve kapsamlı bir çıkarımsal test setini içermektedir. Rapor: [`round2/RAPOR.md`](round2/RAPOR.md) · testler: [`round2/analysis/inferential_tests.ipynb`](round2/analysis/inferential_tests.ipynb).
+
+- **Pilot:** Simetrik puanlamanın geniş "sigorta" ihalelerini ve pas geçmeyi teşvik ettiği görülmüştür. Kurallar buna göre değiştirilmiştir: tutturulamayan ihaleye sabit −50, genişlik için g ≤ 6 sınırı, pas için 0 / −50.
+- **Beceri:** Beceri düzeyi, bot gruplarını bütün testlerde ayırmaktadır (A < M < uzmanlar ≤ aralıklı batak uzmanı; ANOVA F = 477, p < 0,001, η² = 0,010). Botun hangi oyundan öğrendiği (batak, Oh Hell ya da ikisi) çok daha az önemlidir.
+- **Şans ve tahmin:** El gücü puanı neredeyse hiç yordamamaktadır (ANCOVA: hata varyansında −%1,4). Puanı elin gücü değil, ne kadar doğru tahmin edildiği belirlemektedir.
+
+![İkinci tur grup ortalamaları](round2/out/figures/study_a_group_means.png)
+
 ## Yöntem
 
 - **Botlar:** Her oyuncu, kendi elini bilerek kalan kartları 40 kez rastgele dağıtıp kaç el alacağının dağılımını tahmin eder ve beklenen puanı en yüksek aralığı seçer. Oyun sırasında hedefine göre el almaya ya da kaçmaya çalışır.
