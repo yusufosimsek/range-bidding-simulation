@@ -17,6 +17,16 @@
 | `analysis/inferential_tests.ipynb` | All inferential tests, executed / Bütün çıkarımsal testler, çalıştırılmış hâliyle |
 | `out/stats/all_tests.csv` | 133 test results in one table / 133 testin sonucu tek tabloda |
 
+## Raw data / Ham veriler
+
+Compressed raw outputs are in `data/` (`SHA256SUMS.txt` has the checksums). / Sıkıştırılmış ham çıktılar `data/` klasöründedir (`SHA256SUMS.txt` sağlama değerlerini içerir).
+
+```bash
+cd out
+tar xzf ../data/round2_match_runs.tar.gz    # -> out/runs/      (Section 4 / Bölüm 4; not reproducible exactly / birebir üretilemez)
+tar xzf ../data/round2_study_a_b.tar.gz     # -> out/study_a/, out/study_b/  (Section 5 / Bölüm 5)
+```
+
 ## Run / Çalıştırma
 
 ```bash

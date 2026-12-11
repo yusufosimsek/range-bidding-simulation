@@ -281,4 +281,4 @@ Bulgular, aralıklı batağın batak, Oh Hell ya da her ikisinde deneyimli oyunc
 - İhale modeli basit özniteliklere dayanmaktadır. Bu durum, eğitim kaynağının etkisini küçük göstermiş olabilir.
 - Bölüm 4'teki karşılaşma simülasyonlarının tohum değerleri sabitlenmemiştir. Bölüm 5 ve sonrası için tohumlar sabittir.
 - Pilot gözlemler iki elden oluşmaktadır ve nicel bir çıkarım için yeterli değildir.
-- Bölüm 4'teki karşılaşma simülasyonlarının ham verileri (yaklaşık 120 MB) repoya eklenmemiştir. Bölüm 5'in verileri `run_stats_study.sh` ile aynı tohumlarla yeniden üretilebilir.
+- Ham veriler sıkıştırılmış olarak `data/` klasöründedir. Bölüm 4'ün verileri (`round2_match_runs.tar.gz`) sabit tohumla üretilmediğinden yalnızca bu arşivden elde edilebilir. Bölüm 5'in verileri (`round2_study_a_b.tar.gz`) ayrıca `run_stats_study.sh` ile aynı tohumlarla yeniden üretilebilir.

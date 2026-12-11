@@ -288,4 +288,4 @@ The findings suggest that range-bid Batak is easy to pick up for players experie
 - The bidding model relies on simple features. This may make the training source look less important than it is.
 - Seeds were not fixed for the match simulations in Section 4. They are fixed for Section 5 onward.
 - The pilot observations come from two hands, which is not enough for quantitative inference.
-- The raw match-simulation data for Section 4 (about 120 MB) are not included in the repository. The Section 5 data can be regenerated with the same seeds using `run_stats_study.sh`.
+- The raw data are stored, compressed, in `data/`. The Section 4 data (`round2_match_runs.tar.gz`) were generated without fixed seeds, so this archive is the only source for them. The Section 5 data (`round2_study_a_b.tar.gz`) can also be regenerated with the same seeds using `run_stats_study.sh`.
